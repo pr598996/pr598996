@@ -12,6 +12,7 @@ I'm starting with small, practical ideas and turning them into simple demos. I c
 | [CineBridge](https://github.com/pr598996/pooja-rawat/tree/main/cinebridge) | Hear movie dialogue in another language, even when a dub is missing. This is a concept demo; live movie translation is not connected yet. |
 | [OnePrompt](https://github.com/pr598996/pooja-rawat/tree/main/oneprompt) | Try one prompt across AI tools, compare answers, and set a time limit for each. This demo is simulated and does not call AI services. |
 | [ScrollStop Studio](https://github.com/pr598996/pooja-rawat/tree/main/scrollstop-studio) | Sketch short-video ideas designed to catch attention quickly. |
+| [LoopCut](https://github.com/pr598996/pooja-rawat/tree/main/loopcut) | Make three connected 10-second video prompts with fast pacing, consistent characters, and a looping ending. |
 
 ## What I'm exploring
 
