@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Pooja Rawat — Building useful ideas with AI</title>
+  <desc id="desc">A dark teal and violet profile banner with connected sound-wave lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131d"/>
+      <stop offset=".58" stop-color="#191a2b"/>
+      <stop offset="1" stop-color="#101d25"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#78ecd0"/>
+      <stop offset="1" stop-color="#9d92ff"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop offset="0" stop-color="#88e9dc" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#88e9dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="400" rx="24" fill="url(#bg)"/>
+  <ellipse cx="1290" cy="184" rx="440" ry="300" fill="url(#mist)"/>
+  <g fill="none" stroke="url(#glow)" stroke-width="2" opacity=".4">
+    <path d="M805 235 C920 125 1040 125 1155 235 S1390 345 1510 215"/>
+    <path d="M830 265 C940 160 1045 160 1155 265 S1385 355 1510 250" opacity=".6"/>
+    <path d="M850 295 C950 205 1055 205 1158 295 S1380 370 1510 285" opacity=".38"/>
+    <path d="M980 115 C1030 225 1110 285 1220 168 S1410 75 1490 180" opacity=".24"/>
+  </g>
+  <g fill="#151a26" stroke="url(#glow)" stroke-width="3">
+    <circle cx="1044" cy="132" r="10"/><circle cx="1160" cy="235" r="12"/><circle cx="1338" cy="290" r="9"/><circle cx="1478" cy="174" r="11"/>
+  </g>
+  <rect x="98" y="82" width="7" height="235" rx="4" fill="url(#glow)"/>
+  <text x="140" y="166" fill="#f6f7fb" font-family="Arial, sans-serif" font-size="65" font-weight="800" letter-spacing="3">POOJA RAWAT</text>
+  <text x="143" y="220" fill="#a4f4e3" font-family="Arial, sans-serif" font-size="26" font-weight="600">Building useful ideas with AI</text>
+  <text x="144" y="275" fill="#b5bac9" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">CINEBRIDGE  ·  ONEPROMPT  ·  MORE IDEAS IN PROGRESS</text>
+</svg>
